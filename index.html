@@ -628,7 +628,7 @@ img{-webkit-user-drag:none;user-select:none}
     return `<div class="pol-row ${side}${i === 0 ? ' first' : ''}" style="--rot:${ROT[i]}deg">
       <div class="pol-wrap" data-i="${i}" role="button" tabindex="0" aria-label="Photo from ${date}. Tap to see the ticket">
         <div class="kraft"></div><div class="card"></div>
-        <div class="pol"><div class="photo"><img src="assets/p${n}.jpg" alt="${cap.replace(/"/g, '')}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async"></div></div>
+        <div class="pol"><div class="photo"><img src="assets/p${n}.webp" alt="${cap.replace(/"/g, '')}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async"></div></div>
       </div>
       <div class="tk-wrap" aria-live="polite"><div class="ticket">
         <div class="tk-main"><div class="tk-date">${date}</div><div class="tk-cap">${cap}</div></div>
